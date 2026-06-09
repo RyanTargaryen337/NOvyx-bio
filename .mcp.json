@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "nano-banana": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "nano-banana-2-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
